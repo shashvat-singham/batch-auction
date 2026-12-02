@@ -1,8 +1,21 @@
+<div align="center">
+<!-- hero -->
+
 # Batch Auction
 
 **One clearing price for the whole block, and an on-chain settlement that never sorts the book.**
 
-▶ **Live: https://batch-auction.vercel.app** — set a book, drag the supply, then press *Execute the
+[![Live demo](https://img.shields.io/badge/Live%20demo-batch--auction.vercel.app-2ea44f?style=for-the-badge&logo=vercel&logoColor=white)](https://batch-auction.vercel.app)
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=white) ![viem](https://img.shields.io/badge/viem-1E1E20) ![Foundry](https://img.shields.io/badge/Foundry-1F1F1F) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
+<a href="https://batch-auction.vercel.app"><img src="docs/demo/demo.gif" alt="Batch Auction in action" width="880"></a>
+
+<sub>Recorded on the live site · <a href="docs/demo/demo.mp4">full-quality video (MP4)</a></sub>
+
+<!-- /hero -->
+</div>
+
 bytecode* and the page runs the compiled contract in an EVM inside the request and reports the gas the
 interpreter actually charged.
 
@@ -116,3 +129,11 @@ so the site builds — and the EVM demo runs — with no Solidity toolchain pres
 ## License
 
 MIT.
+
+## Tech stack
+
+Next.js · React · TypeScript · Solidity · viem · Foundry · Vitest · Vercel
+
+## Deployment
+
+Deployed on Vercel from this repository: every push to the production branch ships automatically, and pushes that only touch this README or `docs/demo/` are skipped.
